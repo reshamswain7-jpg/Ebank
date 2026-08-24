@@ -1,0 +1,242 @@
+/* =================================
+   CREDIT / DEPOSIT PAGE
+================================= */
+
+.credit-page {
+  min-height: calc(100vh - 72px);
+
+  background: #f4f7fb;
+
+  padding: 55px 20px 70px;
+
+  box-sizing: border-box;
+
+  font-family: Arial, sans-serif;
+
+  color: #172b4d;
+}
+
+
+/* =================================
+   HEADER
+================================= */
+
+.credit-header {
+  text-align: center;
+
+  margin-bottom: 40px;
+}
+
+.credit-header h1 {
+  margin: 0;
+
+  color: #0b1f3a;
+
+  font-size: 34px;
+
+  font-weight: 700;
+}
+
+.credit-header p {
+  margin: 10px 0 0;
+
+  color: #64748b;
+
+  font-size: 15px;
+}
+
+
+/* =================================
+   CARD
+================================= */
+
+.credit-card {
+  width: 100%;
+
+  max-width: 750px;
+
+  margin: 0 auto;
+
+  padding: 38px 42px;
+
+  box-sizing: border-box;
+
+  background: white;
+
+  border: 1px solid #e3e9f1;
+
+  border-radius: 16px;
+
+  box-shadow:
+    0 10px 30px rgba(15, 23, 42, 0.07);
+}
+
+
+/* =================================
+   FORM GROUP
+================================= */
+
+.credit-form-group {
+  width: 100%;
+}
+
+.credit-form-group label {
+  display: block;
+
+  margin-bottom: 10px;
+
+  color: #172b4d;
+
+  font-size: 14px;
+
+  font-weight: 600;
+}
+
+
+/* =================================
+   SEARCH AREA
+================================= */
+
+.account-search {
+  display: flex;
+
+  align-items: stretch;
+
+  gap: 12px;
+
+  width: 100%;
+}
+
+
+/* =================================
+   INPUT
+================================= */
+
+.account-search input {
+  flex: 1;
+
+  min-width: 0;
+
+  height: 50px;
+
+  padding: 0 15px;
+
+  box-sizing: border-box;
+
+  border: 1px solid #d8e0ea;
+
+  border-radius: 8px;
+
+  outline: none;
+
+  background: #fbfcfe;
+
+  color: #172b4d;
+
+  font-family: Arial, sans-serif;
+
+  font-size: 14px;
+
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+
+/* Placeholder */
+
+.account-search input::placeholder {
+  color: #9aa7b7;
+}
+
+
+/* Focus */
+
+.account-search input:focus {
+  border-color: #246bce;
+
+  background: white;
+
+  box-shadow:
+    0 0 0 3px rgba(36, 107, 206, 0.10);
+}
+
+
+/* =================================
+   SEARCH BUTTON
+================================= */
+
+.search-button {
+  height: 50px;
+
+  padding: 0 28px;
+
+  border: none;
+
+  border-radius: 8px;
+
+  background: #246bce;
+
+  color: white;
+
+  font-size: 14px;
+
+  font-weight: 700;
+
+  cursor: pointer;
+
+  transition:
+    background 0.25s ease,
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.search-button:hover {
+  background: #1858b0;
+
+  transform: translateY(-2px);
+
+  box-shadow:
+    0 7px 18px rgba(36, 107, 206, 0.20);
+}
+
+.search-button:active {
+  transform: translateY(0);
+}
+
+
+/* =================================
+   MOBILE
+================================= */
+
+@media (max-width: 650px) {
+
+  .credit-page {
+    padding: 35px 15px 50px;
+  }
+
+  .credit-header h1 {
+    font-size: 28px;
+  }
+
+  .credit-header p {
+    font-size: 13px;
+  }
+
+  .credit-card {
+    padding: 28px 22px;
+  }
+
+  .account-search {
+    flex-direction: column;
+  }
+
+  .account-search input {
+    width: 100%;
+  }
+
+  .search-button {
+    width: 100%;
+  }
+
+}

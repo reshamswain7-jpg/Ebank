@@ -1,0 +1,276 @@
+/* =================================
+   CREATE ACCOUNT PAGE
+================================= */
+
+.create-account-page {
+  min-height: calc(100vh - 72px);
+
+  background: #f4f7fb;
+
+  padding: 45px 20px 70px;
+
+  box-sizing: border-box;
+
+  font-family: Arial, sans-serif;
+
+  color: #172b4d;
+}
+
+
+/* =================================
+   HEADER
+================================= */
+
+.create-account-header {
+  text-align: center;
+
+  margin-bottom: 35px;
+}
+
+.create-account-header h1 {
+  margin: 0;
+
+  color: #0b1f3a;
+
+  font-size: 34px;
+
+  font-weight: 700;
+}
+
+.create-account-header p {
+  margin: 10px 0 0;
+
+  color: #64748b;
+
+  font-size: 15px;
+}
+
+
+/* =================================
+   FORM
+================================= */
+
+.create-account-form {
+  width: 100%;
+
+  max-width: 720px;
+
+  margin: 0 auto;
+
+  padding: 38px 42px;
+
+  box-sizing: border-box;
+
+  background: white;
+
+  border: 1px solid #e3e9f1;
+
+  border-radius: 16px;
+
+  box-shadow:
+    0 10px 30px rgba(15, 23, 42, 0.07);
+}
+
+
+/* =================================
+   FORM GROUP
+================================= */
+
+.form-group {
+  margin-bottom: 22px;
+}
+
+.form-group > label {
+  display: block;
+
+  margin-bottom: 9px;
+
+  color: #172b4d;
+
+  font-size: 14px;
+
+  font-weight: 600;
+}
+
+
+/* =================================
+   INPUTS
+================================= */
+
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group input[type="tel"],
+.form-group textarea {
+  width: 100%;
+
+  padding: 14px 15px;
+
+  box-sizing: border-box;
+
+  border: 1px solid #d8e0ea;
+
+  border-radius: 8px;
+
+  outline: none;
+
+  background: #fbfcfe;
+
+  color: #172b4d;
+
+  font-family: Arial, sans-serif;
+
+  font-size: 14px;
+
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease,
+    background 0.2s ease;
+}
+
+
+/* Placeholder */
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+  color: #9aa7b7;
+}
+
+
+/* Focus */
+
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: #246bce;
+
+  background: white;
+
+  box-shadow:
+    0 0 0 3px rgba(36, 107, 206, 0.10);
+}
+
+
+/* =================================
+   GENDER
+================================= */
+
+.gender-options {
+  display: flex;
+
+  align-items: center;
+
+  gap: 30px;
+
+  min-height: 45px;
+}
+
+.gender-option {
+  display: flex;
+
+  align-items: center;
+
+  gap: 8px;
+
+  cursor: pointer;
+
+  color: #475569;
+
+  font-size: 14px;
+}
+
+.gender-option input {
+  width: 17px;
+  height: 17px;
+
+  cursor: pointer;
+
+  accent-color: #246bce;
+}
+
+
+/* =================================
+   ADDRESS
+================================= */
+
+.form-group textarea {
+  min-height: 125px;
+
+  resize: vertical;
+
+  line-height: 1.5;
+}
+
+
+/* =================================
+   CREATE ACCOUNT BUTTON
+================================= */
+
+.create-account-button {
+  width: 100%;
+
+  min-height: 52px;
+
+  margin-top: 8px;
+
+  border: none;
+
+  border-radius: 8px;
+
+  background: #246bce;
+
+  color: white;
+
+  font-size: 16px;
+
+  font-weight: 700;
+
+  cursor: pointer;
+
+  transition:
+    background 0.25s ease,
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.create-account-button:hover {
+  background: #1858b0;
+
+  transform: translateY(-2px);
+
+  box-shadow:
+    0 8px 20px rgba(36, 107, 206, 0.20);
+}
+
+.create-account-button:active {
+  transform: translateY(0);
+}
+
+
+/* =================================
+   RESPONSIVE
+================================= */
+
+@media (max-width: 650px) {
+
+  .create-account-page {
+    padding: 30px 15px 50px;
+  }
+
+  .create-account-header h1 {
+    font-size: 28px;
+  }
+
+  .create-account-header p {
+    font-size: 13px;
+  }
+
+  .create-account-form {
+    padding: 28px 22px;
+  }
+
+  .gender-options {
+    gap: 18px;
+
+    flex-wrap: wrap;
+  }
+
+}

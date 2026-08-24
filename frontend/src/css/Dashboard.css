@@ -1,0 +1,733 @@
+/* =================================
+   DASHBOARD MAIN
+================================= */
+
+.dashboard {
+  min-height: calc(100vh - 72px);
+  background: #f4f7fb;
+  padding: 45px 50px 70px;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+  color: #172b4d;
+}
+
+
+/* =================================
+   DASHBOARD HEADER
+================================= */
+
+.dashboard-title {
+  margin: 0 0 10px;
+
+  color: #64748b;
+
+  font-size: 14px;
+  font-weight: 700;
+
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+}
+
+.dashboard-header h1 {
+  margin: 0;
+
+  color: #0b1f3a;
+
+  font-size: 34px;
+  font-weight: 700;
+}
+
+.dashboard-header h1 span {
+  font-size: 30px;
+}
+
+.dashboard-subtitle {
+  margin: 10px 0 0;
+
+  color: #64748b;
+
+  font-size: 15px;
+}
+
+
+/* =================================
+   BALANCE SECTION
+================================= */
+
+.balance-section {
+  display: flex;
+  gap: 40px;
+  margin-top: 60px;
+  padding-top: 5px;
+}
+
+.balance-card {
+  position: relative;
+
+  width: 800px;
+  min-height: 260px;
+
+  padding: 40px;
+
+  box-sizing: border-box;
+
+  border-radius: 20px;
+
+  color: white;
+
+  box-shadow:
+    0 15px 35px rgba(15, 23, 42, 0.16);
+
+  transition: transform 0.3s ease,
+              box-shadow 0.3s ease;
+}
+
+.balance-card:hover {
+  transform: translateY(-5px);
+
+  box-shadow:
+    0 20px 40px rgba(15, 23, 42, 0.20);
+}
+
+.balance-card h2 {
+  margin: 0;
+
+  font-size: 42px;
+
+  font-weight: 700;
+
+  letter-spacing: 0.5px;
+}
+
+
+/* =================================
+   TOTAL BALANCE
+================================= */
+
+.total-balance {
+  background: #0b1f3a;
+}
+
+
+/* =================================
+   ACTIVE ACCOUNTS
+================================= */
+
+.active-accounts {
+  background: #16834b;
+}
+
+
+/* =================================
+   CARD DATE
+================================= */
+
+.card-date {
+  position: absolute;
+
+  top: -30px;
+  left: 5px;
+
+  color: #64748b;
+
+  font-size: 13px;
+  font-weight: 600;
+}
+
+
+/* =================================
+   CARD LABEL
+================================= */
+
+.card-label {
+  margin: 8px 0 14px;
+
+  font-size: 16px;
+  font-weight: 500;
+
+  opacity: 0.9;
+}
+
+
+/* =================================
+   BALANCE AMOUNT
+================================= */
+
+.balance-card h2 {
+  margin: 0;
+
+  font-size: 36px;
+
+  font-weight: 700;
+
+  letter-spacing: 0.3px;
+}
+
+
+/* =================================
+   AVAILABLE BALANCE
+================================= */
+
+.card-info {
+  margin: 15px 0 0;
+
+  font-size: 13px;
+
+  opacity: 0.7;
+}
+
+
+/* =================================
+   ACTIVE STATUS
+================================= */
+
+.active-status {
+  display: inline-block;
+
+  margin-top: 20px;
+
+  padding: 6px 14px;
+
+  border-radius: 20px;
+
+  background: rgba(255, 255, 255, 0.18);
+
+  font-size: 11px;
+
+  font-weight: 700;
+
+  letter-spacing: 0.8px;
+}
+
+
+/* =================================
+   COMMON SECTION
+================================= */
+
+.dashboard-section {
+  margin-top: 55px;
+}
+
+
+.section-heading {
+  margin-bottom: 22px;
+}
+
+.section-heading h2 {
+  margin: 0;
+
+  color: #0b1f3a;
+
+  font-size: 22px;
+}
+
+.section-heading p {
+  margin: 7px 0 0;
+
+  color: #64748b;
+
+  font-size: 13px;
+}
+
+
+/* =================================
+   QUICK ACTIONS
+================================= */
+
+.quick-actions {
+  display: grid;
+
+  grid-template-columns:
+    repeat(4, 1fr);
+
+  gap: 20px;
+}
+
+
+.action-card {
+  position: relative;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 15px;
+
+  min-height: 105px;
+
+  padding: 20px;
+
+  box-sizing: border-box;
+
+  background: white;
+
+  border: 1px solid #e6ebf2;
+
+  border-radius: 13px;
+
+  color: #172b4d;
+
+  text-decoration: none;
+
+  box-shadow:
+    0 5px 16px rgba(15, 23, 42, 0.05);
+
+  transition: all 0.3s ease;
+}
+
+.action-card:hover {
+  transform: translateY(-5px);
+
+  box-shadow:
+    0 12px 28px rgba(15, 23, 42, 0.10);
+
+  border-color: #d5deea;
+}
+
+
+/* Action Icons */
+
+.action-icon {
+  width: 48px;
+  height: 48px;
+
+  min-width: 48px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 11px;
+
+  font-size: 22px;
+}
+
+.debit-icon {
+  background: #fff0f0;
+}
+
+.credit-icon {
+  background: #e9f8f0;
+}
+
+.account-icon {
+  background: #edf3ff;
+}
+
+.kyc-icon {
+  background: #fff7e5;
+}
+
+
+/* Action Text */
+
+.action-card h3 {
+  margin: 0;
+
+  color: #0b1f3a;
+
+  font-size: 15px;
+}
+
+.action-card p {
+  margin: 5px 0 0;
+
+  color: #7b8798;
+
+  font-size: 11px;
+}
+
+
+/* Arrow */
+
+.action-arrow {
+  position: absolute;
+
+  right: 17px;
+
+  color: #94a3b8;
+
+  font-size: 19px;
+}
+
+
+/* =================================
+   TRANSACTIONS
+================================= */
+
+.transaction-heading {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+}
+
+.view-all {
+  color: #0b638f;
+
+  text-decoration: none;
+
+  font-size: 13px;
+
+  font-weight: 600;
+}
+
+.view-all:hover {
+  text-decoration: underline;
+}
+
+
+/* Transaction Table */
+
+.transaction-table {
+  width: 100%;
+
+  background: white;
+
+  border: 1px solid #e6ebf2;
+
+  border-radius: 13px;
+
+  overflow: hidden;
+
+  box-shadow:
+    0 5px 16px rgba(15, 23, 42, 0.04);
+}
+
+
+/* Rows */
+
+.transaction-row {
+  display: grid;
+
+  grid-template-columns:
+    1.2fr
+    2fr
+    1fr
+    1.3fr;
+
+  align-items: center;
+
+  min-height: 65px;
+
+  padding: 0 28px;
+
+  border-bottom: 1px solid #edf1f5;
+
+  font-size: 13px;
+
+  color: #64748b;
+}
+
+.transaction-row:last-child {
+  border-bottom: none;
+}
+
+
+/* Header */
+
+.transaction-header {
+  min-height: 50px;
+
+  background: #f8fafc;
+
+  color: #64748b;
+
+  font-size: 11px;
+
+  font-weight: 700;
+
+  text-transform: uppercase;
+
+  letter-spacing: 0.5px;
+}
+
+
+/* Description */
+
+.transaction-description {
+  color: #172b4d;
+
+  font-weight: 600;
+}
+
+
+/* Debit */
+
+.debit-text {
+  color: #dc4c4c;
+
+  font-weight: 600;
+}
+
+.debit-amount {
+  color: #dc4c4c;
+
+  font-weight: 600;
+
+  text-align: right;
+}
+
+
+/* Credit */
+
+.credit-text {
+  color: #16834b;
+
+  font-weight: 600;
+}
+
+.credit-amount {
+  color: #16834b;
+
+  font-weight: 600;
+
+  text-align: right;
+}
+
+
+/* =================================
+   ACCOUNT STATUS
+================================= */
+
+.status-container {
+  display: grid;
+
+  grid-template-columns:
+    repeat(3, 1fr);
+
+  gap: 20px;
+}
+
+
+.status-card {
+  display: flex;
+
+  align-items: center;
+
+  gap: 15px;
+
+  padding: 20px;
+
+  background: white;
+
+  border: 1px solid #e6ebf2;
+
+  border-radius: 13px;
+
+  box-shadow:
+    0 5px 16px rgba(15, 23, 42, 0.04);
+
+  transition: 0.3s ease;
+}
+
+.status-card:hover {
+  transform: translateY(-3px);
+
+  box-shadow:
+    0 10px 22px rgba(15, 23, 42, 0.08);
+}
+
+
+/* Status Icon */
+
+.status-icon {
+  width: 48px;
+  height: 48px;
+
+  min-width: 48px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 11px;
+
+  background: #edf3ff;
+
+  font-size: 21px;
+}
+
+
+/* Status Content */
+
+.status-content {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 5px;
+
+  flex: 1;
+}
+
+.status-content span {
+  color: #7b8798;
+
+  font-size: 11px;
+}
+
+.status-content strong {
+  color: #172b4d;
+
+  font-size: 14px;
+}
+
+
+/* Status Check */
+
+.status-check {
+  width: 27px;
+  height: 27px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  background: #e8f7ef;
+
+  color: #16834b;
+
+  font-size: 14px;
+
+  font-weight: 700;
+}
+
+
+/* =================================
+   TABLET
+================================= */
+
+@media (max-width: 1200px) {
+
+  .dashboard {
+    padding: 40px 35px 60px;
+  }
+
+  .balance-card {
+    width: 440px;
+  }
+
+  .quick-actions {
+    grid-template-columns:
+      repeat(2, 1fr);
+  }
+
+  .status-container {
+    grid-template-columns:
+      1fr;
+  }
+
+}
+
+
+/* =================================
+   TABLET / SMALL LAPTOP
+================================= */
+
+@media (max-width: 950px) {
+
+  .balance-section {
+    flex-direction: column;
+  }
+
+  .balance-card {
+    width: 100%;
+  }
+
+}
+
+
+/* =================================
+   MOBILE
+================================= */
+
+@media (max-width: 650px) {
+
+  .dashboard {
+    padding: 30px 20px 50px;
+  }
+
+  .dashboard-header h1 {
+    font-size: 26px;
+  }
+
+  .dashboard-header h1 span {
+    font-size: 23px;
+  }
+
+  .dashboard-subtitle {
+    font-size: 14px;
+
+    line-height: 1.5;
+  }
+
+  .balance-section {
+    margin-top: 50px;
+
+    gap: 40px;
+  }
+
+  .balance-card {
+    min-height: 200px;
+
+    padding: 28px;
+  }
+
+  .balance-card h2 {
+    font-size: 29px;
+  }
+
+  .quick-actions {
+    grid-template-columns:
+      1fr;
+  }
+
+  .transaction-table {
+    overflow-x: auto;
+  }
+
+  .transaction-row {
+    min-width: 650px;
+  }
+
+  .transaction-heading {
+    align-items: flex-start;
+
+    gap: 15px;
+  }
+
+}
+
+
+/* =================================
+   VERY SMALL MOBILE
+================================= */
+
+@media (max-width: 420px) {
+
+  .dashboard-header h1 {
+    font-size: 23px;
+  }
+
+  .balance-card {
+    min-height: 190px;
+
+    padding: 24px;
+  }
+
+  .balance-card h2 {
+    font-size: 25px;
+  }
+
+  .action-card {
+    min-height: 90px;
+  }
+
+}

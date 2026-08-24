@@ -1,0 +1,368 @@
+/* =================================
+   ACCOUNTS PAGE
+================================= */
+
+.accounts-page {
+  min-height: calc(100vh - 72px);
+
+  background: #f4f7fb;
+
+  padding: 42px 50px 70px;
+
+  box-sizing: border-box;
+
+  font-family: Arial, sans-serif;
+
+  color: #172b4d;
+}
+
+
+/* =================================
+   BREADCRUMB
+================================= */
+
+.accounts-breadcrumb {
+  color: #64748b;
+
+  font-size: 13px;
+
+  font-weight: 600;
+
+  margin-bottom: 12px;
+}
+
+
+/* =================================
+   PAGE HEADER
+================================= */
+
+.accounts-header h1 {
+  margin: 0;
+
+  color: #0b1f3a;
+
+  font-size: 34px;
+
+  font-weight: 700;
+}
+
+.accounts-header p {
+  margin: 9px 0 0;
+
+  color: #64748b;
+
+  font-size: 15px;
+}
+
+
+/* =================================
+   ACCOUNT SUMMARY
+================================= */
+
+.account-summary {
+  display: grid;
+
+  grid-template-columns:
+    repeat(3, 1fr);
+
+  gap: 24px;
+
+  margin-top: 45px;
+}
+
+
+/* Summary Card */
+
+.account-summary-card {
+  min-height: 145px;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 20px;
+
+  padding: 28px;
+
+  box-sizing: border-box;
+
+  background: white;
+
+  border: 1px solid #e5eaf1;
+
+  border-radius: 15px;
+
+  box-shadow:
+    0 7px 20px rgba(15, 23, 42, 0.05);
+
+  transition: 0.3s ease;
+}
+
+.account-summary-card:hover {
+  transform: translateY(-4px);
+
+  box-shadow:
+    0 13px 28px rgba(15, 23, 42, 0.09);
+}
+
+
+/* =================================
+   SUMMARY ICON
+================================= */
+
+.summary-icon {
+  width: 58px;
+
+  height: 58px;
+
+  min-width: 58px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  border-radius: 13px;
+
+  font-size: 25px;
+}
+
+
+/* Balance */
+
+.balance-icon {
+  background: #eaf0ff;
+}
+
+
+/* Accounts */
+
+.account-icon {
+  background: #fff5df;
+}
+
+
+/* Active */
+
+.active-icon {
+  background: #e8f7ef;
+
+  color: #16834b;
+
+  font-weight: 700;
+}
+
+
+/* =================================
+   SUMMARY CONTENT
+================================= */
+
+.summary-content p {
+  margin: 0 0 8px;
+
+  color: #64748b;
+
+  font-size: 13px;
+
+  font-weight: 600;
+}
+
+.summary-content h2 {
+  margin: 0;
+
+  color: #0b1f3a;
+
+  font-size: 27px;
+
+  font-weight: 700;
+}
+
+
+/* =================================
+   BENEFITS SECTION
+================================= */
+
+.benefits-section {
+  margin-top: 60px;
+}
+
+
+/* Benefits Header */
+
+.benefits-label {
+  margin: 0 0 8px;
+
+  color: #64748b;
+
+  font-size: 13px;
+
+  font-weight: 700;
+
+  text-transform: uppercase;
+
+  letter-spacing: 0.7px;
+}
+
+.benefits-header h2 {
+  margin: 0;
+
+  color: #0b1f3a;
+
+  font-size: 23px;
+
+  font-weight: 700;
+}
+
+
+/* =================================
+   BENEFITS GRID
+================================= */
+
+.benefits-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(4, 1fr);
+
+  gap: 20px;
+
+  margin-top: 25px;
+}
+
+
+/* Benefit Card */
+
+.benefit-card {
+  min-height: 210px;
+
+  padding: 28px;
+
+  box-sizing: border-box;
+
+  background: white;
+
+  border: 1px solid #e5eaf1;
+
+  border-radius: 15px;
+
+  box-shadow:
+    0 7px 20px rgba(15, 23, 42, 0.045);
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.benefit-card:hover {
+  transform: translateY(-5px);
+
+  box-shadow:
+    0 14px 28px rgba(15, 23, 42, 0.09);
+}
+
+
+/* =================================
+   BENEFIT ICON
+================================= */
+
+.benefit-icon {
+  width: 52px;
+
+  height: 52px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  margin-bottom: 20px;
+
+  border-radius: 12px;
+
+  background: #edf3ff;
+
+  font-size: 24px;
+}
+
+
+/* =================================
+   BENEFIT TEXT
+================================= */
+
+.benefit-card h3 {
+  margin: 0;
+
+  color: #0b1f3a;
+
+  font-size: 16px;
+
+  font-weight: 700;
+}
+
+.benefit-card p {
+  margin: 10px 0 0;
+
+  color: #64748b;
+
+  font-size: 13px;
+
+  line-height: 1.7;
+}
+
+
+/* =================================
+   RESPONSIVE
+================================= */
+
+@media (max-width: 1150px) {
+
+  .benefits-grid {
+    grid-template-columns:
+      repeat(2, 1fr);
+  }
+
+}
+
+
+@media (max-width: 900px) {
+
+  .account-summary {
+    grid-template-columns:
+      1fr;
+  }
+
+  .account-summary-card {
+    min-height: 130px;
+  }
+
+}
+
+
+@media (max-width: 650px) {
+
+  .accounts-page {
+    padding: 30px 20px 50px;
+  }
+
+  .accounts-header h1 {
+    font-size: 28px;
+  }
+
+  .accounts-header p {
+    font-size: 13px;
+
+    line-height: 1.6;
+  }
+
+  .benefits-grid {
+    grid-template-columns:
+      1fr;
+  }
+
+  .benefit-card {
+    min-height: auto;
+  }
+
+}
